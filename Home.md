@@ -25,4 +25,13 @@ Al presionar Login con google, deberá validar por medio del servicio de Firebas
 ![imagen](https://user-images.githubusercontent.com/109394677/204334427-8d31b561-3697-4114-8357-c481645d89b0.png)
 
 
+Si el usuario es validado, mostrará la siguiente pantalla. 
 
+![imagen](https://user-images.githubusercontent.com/109394677/204335374-0c4ce28a-9412-4000-8b9d-0eda486e4922.png)
+
+
+En donde los valores (rango) de semáforo (ROJO/AMARILLO/VERDE), deberá ser configurados, por medio de ...
+Dichos valores, serán leídos desde Firebase. 
+
+## Agregar un nuevo dispositivo. 
+Al presionar el botón Flotante, podrá agregarse un nuevo dispositivo. 
