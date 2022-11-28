@@ -1,4 +1,4 @@
-# Proyecto IoT. 
+# Instrucciones. 
 El siguiente proyecto, se utilizará para conectar un dispositivo IoT, a una base de datos en la nube, en donde un dispositivo Móvil, sea capaz de actualizar el estado. 
 ![imagen](https://user-images.githubusercontent.com/109394677/204330793-b50e9603-a891-48df-b4ad-13763f6fbdc1.png)
 
